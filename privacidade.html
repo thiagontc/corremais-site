@@ -10,10 +10,11 @@
 <header><a href="./" class="marca">Corre<span>+</span></a></header>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 7 de dezembro de 2026</p>
+<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 8 de dezembro de 2026</p>
 
 <p>O Corre+ é um app de planejamento financeiro para motoristas e entregadores. Ele foi feito para
-funcionar <strong>sem conta e sem servidor próprio</strong>: tudo o que você registra fica no seu celular.
+funcionar <strong>sem conta</strong>: tudo o que você registra fica no seu celular. O único servidor do
+Corre+ recebe apenas os relatos de perigo que você escolher mandar (seção 5), sem nome nem telefone.
 Esta política explica, em linguagem direta, o que o app usa, por quê e quais são os seus direitos pela
 Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 
@@ -28,6 +29,9 @@ Nós não recebemos, não vendemos e não compartilhamos esses dados.</li>
 Uber Driver e 99 Motorista. O que é lido fica no seu celular.</li>
 <li>Se você ligar os <strong>alertas de áreas de risco</strong> (opcional), os endereços da oferta são enviados
 ao serviço de localização do Google (Android) só para achar o ponto no mapa. Eles nunca são enviados para nós.</li>
+<li>Se você mandar um <strong>relato de perigo</strong> (opcional), o servidor do Corre+ recebe o tipo, a hora,
+o local e um código aleatório do aparelho, mas guarda só a área aproximada e um código embaralhado, e apaga tudo
+em até 13 meses. Ninguém vê quem relatou.</li>
 </ul>
 
 <h2>1. Dados que você registra no app</h2>
@@ -63,7 +67,7 @@ tempo total, nota do passageiro e o resultado. Endereços, nomes e demais textos
 <strong>não são guardados</strong>.</li>
 <li><strong>O que sai do aparelho:</strong> a leitura e o cálculo acontecem no seu celular e nada é enviado
 para nós nem usado para publicidade. A única exceção são os endereços da oferta quando os alertas de risco
-estão ligados (seção 4).</li>
+estão ligados (seção 4) e, se você mandar um relato de perigo, os dados descritos na seção 5.</li>
 </ul>
 
 <h2>4. Alertas de áreas de risco</h2>
@@ -72,8 +76,9 @@ com muitos roubos registrados recentemente, usando registros públicos da SSP-SP
 começam desligados e só funcionam depois que você lê o aviso no app e liga.</p>
 <ul>
 <li><strong>Mapa de risco:</strong> o app baixa um mapa público, feito por nós a partir desses registros, de
-um site público (GitHub Pages). O download não leva nenhum dado seu, além do que qualquer acesso à internet
-leva (como o endereço IP, tratado pelo GitHub). A consulta ao mapa acontece no seu celular.</li>
+um site público (GitHub Pages). O mapa também inclui os relatos de motoristas confirmados (seção 5), só com a
+área, o tipo e a data. O download não leva nenhum dado seu, além do que qualquer acesso à internet leva (como o
+endereço IP, tratado pelo GitHub). A consulta ao mapa acontece no seu celular.</li>
 <li><strong>Endereços da oferta:</strong> para achar no mapa o ponto de embarque e, quando a oferta mostra a
 rua, o de destino, o app envia o texto do endereço ao serviço de localização do Google (o Geocoder do
 Android), que devolve as coordenadas. Esse envio é feito pelo Android e segue a
@@ -89,23 +94,64 @@ registros, período e fonte). O texto dos endereços não fica guardado.</li>
 são apagados.</li>
 </ul>
 
-<h2>5. Notificações</h2>
+<h2>5. Relatos dos motoristas</h2>
+<p>Opcional e grátis, para quem usa os alertas de áreas de risco. Durante a jornada, você pode tocar em
+<strong>Relatar perigo</strong> e dizer o que houve onde você está (roubo, tentativa de roubo, ameaça ou
+tiroteio). Quando motoristas diferentes relatam o mesmo lugar, isso vira alerta para todos.</p>
+<ul>
+<li><strong>Só no celular:</strong> todo relato fica na sua lista (Mais › Alertas de áreas de risco › Meus
+relatos) e vale como alerta para você por 30 dias. Relatos só são enviados depois de 30 dias de uso do app e 20
+ofertas lidas; antes disso, ficam só no seu celular.</li>
+<li><strong>O que é enviado:</strong> o tipo do relato, se foi no embarque, no destino ou durante a jornada, a
+hora, a localização do GPS no momento do toque, o estado (UF), um código aleatório criado na instalação do
+app, a data de instalação, o número de ofertas lidas (até 20) e um atestado da Google Play de que o app é o
+original e foi instalado pela Play (Play Integrity). Nome, telefone, e-mail, conta da Uber ou da 99, valores e
+trajeto <strong>não são enviados</strong>.</li>
+<li><strong>O que o servidor guarda:</strong> a localização vira na hora uma área aproximada (célula de cerca de
+0,1 km²) e a coordenada é descartada. O código aleatório é guardado só embaralhado (hash com chave secreta), para
+aplicar os limites (3 relatos por dia, 1 por lugar a cada 30 dias) e uma reputação que dá menos peso a quem
+relata muito sem confirmação. A data de instalação, o número de ofertas e o atestado da Google Play são
+conferidos e descartados.</li>
+<li><strong>Para que é usado:</strong> criar alertas para todos os motoristas e evitar abusos e relatos falsos.
+Um lugar só vira alerta quando 3 motoristas diferentes o relatam em até 30 dias. Relatos não são registros
+oficiais e não são conferidos pela polícia; o app mostra isso no alerta. Relate só o que você viu ou viveu.</li>
+<li><strong>O que fica público:</strong> só os relatos confirmados, no mapa de risco, com a área, o tipo e a
+data. Ninguém, nem outros motoristas, vê quem relatou.</li>
+<li><strong>Quem processa:</strong> o servidor roda na Cloudflare, que pode guardar os dados fora do Brasil
+(transferência internacional, art. 33 da LGPD, com as garantias contratuais da Cloudflare). A Cloudflare mantém
+registros técnicos de acesso (como endereço IP e horário) por até 7 dias. O atestado da Play Integrity é gerado
+e conferido pela Google, conforme a
+<a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>.</li>
+<li><strong>Por quanto tempo:</strong> relatos que não foram confirmados em 30 dias ou que você retirou são
+apagados 60 dias depois de enviados; relatos confirmados, 13 meses depois do ocorrido. O código embaralhado é
+apagado junto com o último relato dele.</li>
+<li><strong>Desfazer e retirar:</strong> depois do toque, você tem alguns segundos para desfazer, e nada é
+enviado. Um relato enviado pode ser retirado em até 24 horas em Meus relatos. Depois disso, ele não pode ser
+ligado a você por nós e segue os prazos acima. Apagar todos os dados do app apaga o código aleatório do
+celular, e os relatos já enviados deixam de ter ligação com o aparelho.</li>
+<li><strong>Base legal:</strong> o envio só acontece quando você toca para relatar (consentimento, art. 7º, I,
+da LGPD); os limites e a verificação contra fraude se apoiam no legítimo interesse de manter os alertas
+confiáveis (art. 7º, IX).</li>
+</ul>
+
+<h2>6. Notificações</h2>
 <p>Usadas para mostrar que uma jornada está em andamento (e permitir pausá-la ou finalizá-la) e para avisar
 quando a leitura automática de ofertas foi desligada pelo celular, por exemplo depois de uma atualização.</p>
 
-<h2>6. Compras e assinatura (Corre+ Pro)</h2>
+<h2>7. Compras e assinatura (Corre+ Pro)</h2>
 <p>A compra é feita pelo Google Play Faturamento. A Google trata os dados de pagamento conforme a
 <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>. Para confirmar que
 o Pro está ativo, o app guarda no próprio celular o comprovante de compra assinado pela Google Play
 (identificador do produto, data e código da compra). Esse comprovante não é enviado para nós.</p>
 
-<h2>7. Exportação e backup</h2>
+<h2>8. Exportação e backup</h2>
 <p>Quando você exporta dados (CSV, PDF, Excel ou arquivo de backup), o app cria o arquivo e abre o
 compartilhamento do Android. Você escolhe para onde ele vai. Depois disso, o arquivo segue as regras do
 app ou serviço que você escolheu.</p>
 
-<h2>8. Seus direitos e como apagar tudo</h2>
-<p>Como os dados ficam no seu aparelho, você mesmo tem controle total sobre eles:</p>
+<h2>9. Seus direitos e como apagar tudo</h2>
+<p>Como os dados ficam no seu aparelho, você mesmo tem controle total sobre eles (para os relatos enviados,
+veja a seção 5):</p>
 <ul>
 <li><strong>Acessar e levar seus dados:</strong> Mais › Privacidade e dados › Exportar meus dados.</li>
 <li><strong>Corrigir:</strong> edite qualquer lançamento, plano ou jornada no próprio app.</li>
@@ -114,18 +160,19 @@ Cancelar ou deixar de assinar o Pro nunca apaga seus dados. Apagar os dados não
 que é gerenciada na Google Play.</li>
 </ul>
 
-<h2>9. Crianças</h2>
+<h2>10. Crianças</h2>
 <p>O Corre+ é destinado a maiores de 18 anos e não é direcionado a crianças.</p>
 
-<h2>10. Segurança</h2>
+<h2>11. Segurança</h2>
 <p>Os dados ficam na área privada do app, protegida pelo Android. Recomendamos manter o bloqueio de tela
 ativo. Arquivos que você exporta ficam sob sua guarda.</p>
 
-<h2>11. Mudanças nesta política</h2>
+<h2>12. Mudanças nesta política</h2>
 <p>Se o app passar a enviar algum outro dado para fora do aparelho (por exemplo, sincronização opcional),
-esta política será atualizada antes disso, com aviso no app.</p>
+esta política será atualizada antes disso, com aviso no app. A versão de 8 de dezembro de 2026 incluiu os relatos
+dos motoristas (seção 5), avisados na tela de novidades da versão 0.7.0.</p>
 
-<h2>12. Contato</h2>
+<h2>13. Contato</h2>
 <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:app.corremais@gmail.com">app.corremais@gmail.com</a>.</p>
 </main>
 <footer>Corre+ · Seu copiloto financeiro na rua</footer>

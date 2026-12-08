@@ -10,7 +10,7 @@
 <header><a href="./" class="marca">Corre<span>+</span></a></header>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 3 de dezembro de 2026</p>
+<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 7 de dezembro de 2026</p>
 
 <p>O Corre+ é um app de planejamento financeiro para motoristas e entregadores. Ele foi feito para
 funcionar <strong>sem conta e sem servidor próprio</strong>: tudo o que você registra fica no seu celular.
@@ -24,8 +24,10 @@ Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 Nós não recebemos, não vendemos e não compartilhamos esses dados.</li>
 <li>Não há anúncios, rastreamento publicitário nem ferramentas de análise de terceiros.</li>
 <li>Pagamentos do Corre+ Pro são processados pela Google Play. Nós não recebemos dados do seu cartão.</li>
-<li>A leitura automática de ofertas (opcional, no Pro) usa o serviço de acessibilidade do Android só nos apps
+<li>A leitura automática de ofertas (opcional) usa o serviço de acessibilidade do Android só nos apps
 Uber Driver e 99 Motorista. O que é lido fica no seu celular.</li>
+<li>Se você ligar os <strong>alertas de áreas de risco</strong> (opcional), os endereços da oferta são enviados
+ao serviço de localização do Google (Android) só para achar o ponto no mapa. Eles nunca são enviados para nós.</li>
 </ul>
 
 <h2>1. Dados que você registra no app</h2>
@@ -41,42 +43,68 @@ e para quando você pausa ou finaliza. O app guarda a distância medida e os hor
 informar os quilômetros manualmente.</p>
 
 <h2>3. Leitura automática de ofertas (serviço de acessibilidade)</h2>
-<p>O avaliador de corridas do Corre+ Pro pode ler automaticamente as ofertas de corrida que aparecem nos
-apps <strong>Uber Driver</strong> e <strong>99 Motorista</strong>, para mostrar na hora se a corrida compensa
-pelas suas metas. Para isso, ele usa o serviço de acessibilidade do Android (AccessibilityService).</p>
+<p>O Corre+ pode ler automaticamente as ofertas de corrida que aparecem nos apps <strong>Uber Driver</strong>
+e <strong>99 Motorista</strong>, para mostrar na hora se a corrida compensa pelas suas metas (Corre+ Pro) e,
+se você ligar, alertas de áreas de risco (grátis, seção 4). Para isso, ele usa o serviço de acessibilidade
+do Android (AccessibilityService).</p>
 <ul>
 <li><strong>É opcional e depende de você:</strong> antes de ativar, o app mostra um aviso explicando o que
 é lido. A ativação é feita por você nas configurações de acessibilidade do Android, e você pode desligar a
 qualquer momento no mesmo lugar.</li>
 <li><strong>O que é lido:</strong> o texto exibido na tela somente desses dois apps. Desse texto, o Corre+
 usa o valor da corrida, a distância e o tempo até o passageiro, a distância e o tempo da viagem e a nota do
-passageiro. Telas de outros apps não são lidas.</li>
+passageiro e, com os alertas de risco ligados, os endereços de embarque e destino. Telas de outros apps não
+são lidas.</li>
 <li><strong>Para que é usado:</strong> calcular o valor por km e por hora da oferta, compará-lo com os seus
 critérios e mostrar o resultado num aviso por cima da tela. O Corre+ não toca na tela, não aceita nem
 recusa corridas por você e não controla outros apps.</li>
 <li><strong>O que fica guardado:</strong> um histórico das ofertas avaliadas com valor, distância total,
 tempo total, nota do passageiro e o resultado. Endereços, nomes e demais textos da tela
 <strong>não são guardados</strong>.</li>
-<li><strong>Nada sai do aparelho:</strong> a leitura e o cálculo acontecem no seu celular. Nada é enviado
-para nós, para servidores ou para terceiros, e nada é usado para publicidade.</li>
+<li><strong>O que sai do aparelho:</strong> a leitura e o cálculo acontecem no seu celular e nada é enviado
+para nós nem usado para publicidade. A única exceção são os endereços da oferta quando os alertas de risco
+estão ligados (seção 4).</li>
 </ul>
 
-<h2>4. Notificações</h2>
+<h2>4. Alertas de áreas de risco</h2>
+<p>Opcional e grátis. Antes de aceitar uma corrida, o Corre+ avisa se o embarque ou o destino fica numa área
+com muitos roubos registrados recentemente, usando registros públicos da SSP-SP e do ISP-RJ. Os alertas
+começam desligados e só funcionam depois que você lê o aviso no app e liga.</p>
+<ul>
+<li><strong>Mapa de risco:</strong> o app baixa um mapa público, feito por nós a partir desses registros, de
+um site público (GitHub Pages). O download não leva nenhum dado seu, além do que qualquer acesso à internet
+leva (como o endereço IP, tratado pelo GitHub). A consulta ao mapa acontece no seu celular.</li>
+<li><strong>Endereços da oferta:</strong> para achar no mapa o ponto de embarque e, quando a oferta mostra a
+rua, o de destino, o app envia o texto do endereço ao serviço de localização do Google (o Geocoder do
+Android), que devolve as coordenadas. Esse envio é feito pelo Android e segue a
+<a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>. Os endereços
+<strong>não são enviados para nós</strong>.</li>
+<li><strong>Sua região:</strong> para saber se há dados no estado onde você está, o app usa a localização
+aproximada do celular quando você abre o app. Se ela não bastar, a coordenada é enviada ao mesmo serviço de
+localização do Google para descobrir o estado. O app guarda só o estado.</li>
+<li><strong>O que fica guardado no celular:</strong> o mapa de risco, um código (hash) de cada endereço já
+consultado com o ponto achado, para não repetir a consulta, e o último alerta mostrado (nível, número de
+registros, período e fonte). O texto dos endereços não fica guardado.</li>
+<li><strong>Desligar:</strong> em Mais › Alertas de áreas de risco. Ao desligar, o mapa e os pontos guardados
+são apagados.</li>
+</ul>
+
+<h2>5. Notificações</h2>
 <p>Usadas para mostrar que uma jornada está em andamento (e permitir pausá-la ou finalizá-la) e para avisar
 quando a leitura automática de ofertas foi desligada pelo celular, por exemplo depois de uma atualização.</p>
 
-<h2>5. Compras e assinatura (Corre+ Pro)</h2>
+<h2>6. Compras e assinatura (Corre+ Pro)</h2>
 <p>A compra é feita pelo Google Play Faturamento. A Google trata os dados de pagamento conforme a
 <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>. Para confirmar que
 o Pro está ativo, o app guarda no próprio celular o comprovante de compra assinado pela Google Play
 (identificador do produto, data e código da compra). Esse comprovante não é enviado para nós.</p>
 
-<h2>6. Exportação e backup</h2>
+<h2>7. Exportação e backup</h2>
 <p>Quando você exporta dados (CSV, PDF, Excel ou arquivo de backup), o app cria o arquivo e abre o
 compartilhamento do Android. Você escolhe para onde ele vai. Depois disso, o arquivo segue as regras do
 app ou serviço que você escolheu.</p>
 
-<h2>7. Seus direitos e como apagar tudo</h2>
+<h2>8. Seus direitos e como apagar tudo</h2>
 <p>Como os dados ficam no seu aparelho, você mesmo tem controle total sobre eles:</p>
 <ul>
 <li><strong>Acessar e levar seus dados:</strong> Mais › Privacidade e dados › Exportar meus dados.</li>
@@ -86,18 +114,18 @@ Cancelar ou deixar de assinar o Pro nunca apaga seus dados. Apagar os dados não
 que é gerenciada na Google Play.</li>
 </ul>
 
-<h2>8. Crianças</h2>
+<h2>9. Crianças</h2>
 <p>O Corre+ é destinado a maiores de 18 anos e não é direcionado a crianças.</p>
 
-<h2>9. Segurança</h2>
+<h2>10. Segurança</h2>
 <p>Os dados ficam na área privada do app, protegida pelo Android. Recomendamos manter o bloqueio de tela
 ativo. Arquivos que você exporta ficam sob sua guarda.</p>
 
-<h2>10. Mudanças nesta política</h2>
-<p>Se o app passar a enviar algum dado para fora do aparelho (por exemplo, sincronização opcional),
+<h2>11. Mudanças nesta política</h2>
+<p>Se o app passar a enviar algum outro dado para fora do aparelho (por exemplo, sincronização opcional),
 esta política será atualizada antes disso, com aviso no app.</p>
 
-<h2>11. Contato</h2>
+<h2>12. Contato</h2>
 <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:app.corremais@gmail.com">app.corremais@gmail.com</a>.</p>
 </main>
 <footer>Corre+ · Seu copiloto financeiro na rua</footer>

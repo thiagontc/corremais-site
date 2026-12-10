@@ -10,11 +10,12 @@
 <header><a href="./" class="marca">Corre<span>+</span></a></header>
 <main>
 <h1>Política de Privacidade</h1>
-<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 8 de dezembro de 2026</p>
+<p class="data">Vigente desde 30 de novembro de 2026 · Atualizada em 9 de dezembro de 2026</p>
 
 <p>O Corre+ é um app de planejamento financeiro para motoristas e entregadores. Ele foi feito para
 funcionar <strong>sem conta</strong>: tudo o que você registra fica no seu celular. O único servidor do
-Corre+ recebe apenas os relatos de perigo que você escolher mandar (seção 5), sem nome nem telefone.
+Corre+ recebe apenas as opiniões sobre pontos de embarque e desembarque que você escolher mandar (seção 5),
+sem nome nem telefone.
 Esta política explica, em linguagem direta, o que o app usa, por quê e quais são os seus direitos pela
 Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018).</p>
 
@@ -29,9 +30,9 @@ Nós não recebemos, não vendemos e não compartilhamos esses dados.</li>
 Uber Driver e 99 Motorista. O que é lido fica no seu celular.</li>
 <li>Se você ligar os <strong>alertas de áreas de risco</strong> (opcional), os endereços da oferta são enviados
 ao serviço de localização do Google (Android) só para achar o ponto no mapa. Eles nunca são enviados para nós.</li>
-<li>Se você mandar um <strong>relato de perigo</strong> (opcional), o servidor do Corre+ recebe o tipo, a hora,
-o local e um código aleatório do aparelho, mas guarda só a área aproximada e um código embaralhado, e apaga tudo
-em até 13 meses. Ninguém vê quem relatou.</li>
+<li>Se você der sua <strong>opinião sobre um ponto</strong> de embarque ou desembarque (opcional), o servidor do
+Corre+ recebe só "indico" ou "não indico", a área aproximada, o dia e um código aleatório do aparelho; guarda a área
+e um código embaralhado e apaga tudo em até 90 dias. Ninguém vê quem opinou.</li>
 </ul>
 
 <h2>1. Dados que você registra no app</h2>
@@ -94,44 +95,55 @@ registros, período e fonte). O texto dos endereços não fica guardado.</li>
 são apagados.</li>
 </ul>
 
-<h2>5. Relatos dos motoristas</h2>
-<p>Opcional e grátis, para quem usa os alertas de áreas de risco. Durante a jornada, você pode tocar em
-<strong>Relatar perigo</strong> e dizer o que houve onde você está (roubo, tentativa de roubo, ameaça ou
-tiroteio). Quando motoristas diferentes relatam o mesmo lugar, isso vira alerta para todos.</p>
+<h2>5. Opinião dos motoristas sobre pontos de embarque e desembarque</h2>
+<p>Opcional e grátis, para quem usa os alertas de áreas de risco. Você diz só se <strong>indica</strong> ou
+<strong>não indica</strong> um ponto, pensando em parar com calma e em segurança para embarcar ou desembarcar.
+Não há tipo de ocorrência, texto livre nem nome de lugar. Quando vários motoristas concordam sobre uma região, a
+opinião aparece para todos no balão da oferta, sempre marcada como não oficial.</p>
 <ul>
-<li><strong>Só no celular:</strong> todo relato fica na sua lista (Mais › Alertas de áreas de risco › Meus
-relatos) e vale como alerta para você por 30 dias. Relatos só são enviados depois de 30 dias de uso do app e 20
-ofertas lidas; antes disso, ficam só no seu celular.</li>
-<li><strong>O que é enviado:</strong> o tipo do relato, se foi no embarque, no destino ou durante a jornada, a
-hora, a localização do GPS no momento do toque, o estado (UF), um código aleatório criado na instalação do
-app, a data de instalação, o número de ofertas lidas (até 20) e um atestado da Google Play de que o app é o
-original e foi instalado pela Play (Play Integrity). Nome, telefone, e-mail, conta da Uber ou da 99, valores e
-trajeto <strong>não são enviados</strong>.</li>
-<li><strong>O que o servidor guarda:</strong> a localização vira na hora uma área aproximada (célula de cerca de
-0,1 km²) e a coordenada é descartada. O código aleatório é guardado só embaralhado (hash com chave secreta), para
-aplicar os limites (3 relatos por dia, 1 por lugar a cada 30 dias) e uma reputação que dá menos peso a quem
-relata muito sem confirmação. A data de instalação, o número de ofertas e o atestado da Google Play são
+<li><strong>Pontos para avaliar (só no celular):</strong> durante a jornada, o app guarda no seu celular, por 2
+dias, os pontos onde o carro ficou parado e, quando houver, se eram o embarque ou o destino de uma oferta lida.
+Esses pontos e o nome da rua (calculado no próprio celular) <strong>não são enviados</strong>. Eles servem para
+você avaliar com calma em Avaliar locais, ou na hora pelo botão com pino e estrela.</li>
+<li><strong>Quando a opinião é enviada:</strong> só quando você toca em Indico ou Não indico, depois de alguns
+segundos para desfazer. Opiniões só são enviadas depois de 30 dias de uso do app e 20 ofertas lidas, e só sobre
+paradas de hoje ou de ontem; antes disso ficam só no seu celular e valem só para você.</li>
+<li><strong>O que é enviado:</strong> a opinião ("indico" ou "não indico"), a localização do ponto arredondada
+no celular (cerca de 100 m), o dia (sem hora), um código aleatório criado na instalação do app, a data de
+instalação, o número de ofertas lidas (até 20) e um atestado da Google Play de que o app é o original
+(Play Integrity). Nome, telefone, e-mail, conta da Uber ou da 99, valores, horário e trajeto
+<strong>não são enviados</strong>.</li>
+<li><strong>O que o servidor guarda:</strong> a área aproximada (célula de cerca de 0,1 km²), a opinião, o dia e
+um código embaralhado (hash com chave secreta) feito com o código do aparelho e a região (cerca de 5 km²): ele
+serve para contar um voto por motorista em cada região e aplicar o limite de 5 opiniões por dia, e não liga
+opiniões de regiões diferentes ao mesmo aparelho. A data de instalação, o número de ofertas e o atestado são
 conferidos e descartados.</li>
-<li><strong>Para que é usado:</strong> criar alertas para todos os motoristas e evitar abusos e relatos falsos.
-Um lugar só vira alerta quando 3 motoristas diferentes o relatam em até 30 dias. Relatos não são registros
-oficiais e não são conferidos pela polícia; o app mostra isso no alerta. Relate só o que você viu ou viveu.</li>
-<li><strong>O que fica público:</strong> só os relatos confirmados, no mapa de risco, com a área, o tipo e a
-data. Ninguém, nem outros motoristas, vê quem relatou.</li>
+<li><strong>O que fica público:</strong> só contagens por região, por exemplo "4 de 5 motoristas não indicam",
+quando pelo menos 3 motoristas diferentes opinam na mesma região nos últimos 90 dias e há maioria clara. O app
+baixa o mapa inteiro de opiniões e procura a região no celular: o servidor não sabe para onde você vai. Ninguém,
+nem outros motoristas, vê quem opinou.</li>
+<li><strong>Não é dado oficial:</strong> a opinião dos motoristas não é verificada, não é registro de crime e não
+garante segurança nem risco. Ela aparece separada do alerta oficial.</li>
 <li><strong>Quem processa:</strong> o servidor roda na Cloudflare, que pode guardar os dados fora do Brasil
 (transferência internacional, art. 33 da LGPD, com as garantias contratuais da Cloudflare). A Cloudflare mantém
 registros técnicos de acesso (como endereço IP e horário) por até 7 dias. O atestado da Play Integrity é gerado
 e conferido pela Google, conforme a
 <a href="https://policies.google.com/privacy">Política de Privacidade da Google</a>.</li>
-<li><strong>Por quanto tempo:</strong> relatos que não foram confirmados em 30 dias ou que você retirou são
-apagados 60 dias depois de enviados; relatos confirmados, 13 meses depois do ocorrido. O código embaralhado é
-apagado junto com o último relato dele.</li>
+<li><strong>Por quanto tempo:</strong> cada opinião é apagada 90 dias depois do envio. O contador do limite
+diário é apagado em 2 dias.</li>
 <li><strong>Desfazer e retirar:</strong> depois do toque, você tem alguns segundos para desfazer, e nada é
-enviado. Um relato enviado pode ser retirado em até 24 horas em Meus relatos. Depois disso, ele não pode ser
-ligado a você por nós e segue os prazos acima. Apagar todos os dados do app apaga o código aleatório do
-celular, e os relatos já enviados deixam de ter ligação com o aparelho.</li>
-<li><strong>Base legal:</strong> o envio só acontece quando você toca para relatar (consentimento, art. 7º, I,
-da LGPD); os limites e a verificação contra fraude se apoiam no legítimo interesse de manter os alertas
-confiáveis (art. 7º, IX).</li>
+enviado. Uma opinião enviada pode ser retirada em até 24 horas em Mais › Alertas de áreas de risco › Minhas
+opiniões. Depois disso, ela não pode ser ligada a você por nós e segue o prazo acima. Apagar todos os dados do
+app apaga o código aleatório e os pontos para avaliar do celular.</li>
+<li><strong>Contestação:</strong> o responsável por um local pode pedir a revisão da opinião publicada sobre a
+região em <a href="contestacao.html">Contestar uma opinião</a>. Os dados de quem pede (nome, contato e vínculo
+com o local) são usados só para a análise e guardados por 6 meses.</li>
+<li><strong>Base legal:</strong> o envio só acontece quando você toca na sua opinião (consentimento, art. 7º, I,
+da LGPD); os limites e a verificação contra fraude se apoiam no legítimo interesse de manter as opiniões
+confiáveis (art. 7º, IX). Os pedidos de contestação, no legítimo interesse e no exercício regular de direitos
+(art. 7º, IX e VI).</li>
+<li><strong>Relatos de perigo (versão 0.7.0):</strong> foram substituídos pela opinião. Os relatos guardados no
+celular são apagados ao atualizar o app, e os do servidor, que vieram só de testes, foram apagados.</li>
 </ul>
 
 <h2>6. Notificações</h2>
@@ -150,7 +162,7 @@ compartilhamento do Android. Você escolhe para onde ele vai. Depois disso, o ar
 app ou serviço que você escolheu.</p>
 
 <h2>9. Seus direitos e como apagar tudo</h2>
-<p>Como os dados ficam no seu aparelho, você mesmo tem controle total sobre eles (para os relatos enviados,
+<p>Como os dados ficam no seu aparelho, você mesmo tem controle total sobre eles (para as opiniões enviadas,
 veja a seção 5):</p>
 <ul>
 <li><strong>Acessar e levar seus dados:</strong> Mais › Privacidade e dados › Exportar meus dados.</li>
@@ -169,8 +181,9 @@ ativo. Arquivos que você exporta ficam sob sua guarda.</p>
 
 <h2>12. Mudanças nesta política</h2>
 <p>Se o app passar a enviar algum outro dado para fora do aparelho (por exemplo, sincronização opcional),
-esta política será atualizada antes disso, com aviso no app. A versão de 8 de dezembro de 2026 incluiu os relatos
-dos motoristas (seção 5), avisados na tela de novidades da versão 0.7.0.</p>
+esta política será atualizada antes disso, com aviso no app. A versão de 9 de dezembro de 2026 trocou os relatos de
+perigo pela opinião dos motoristas sobre pontos de embarque e desembarque (seção 5), avisada na tela de novidades
+da versão 0.8.0.</p>
 
 <h2>13. Contato</h2>
 <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:app.corremais@gmail.com">app.corremais@gmail.com</a>.</p>
